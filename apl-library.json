@@ -1,0 +1,20 @@
+{
+  "name": "wrapt",
+  "package": "wrapt",
+  "version": "1.0.0",
+  "title": "مكتبة wrapt — المغلفات والديكورات للغة APL",
+  "description": "المغلفات والديكورات. كلمات عربية للغة APL تلف حزمة wrapt.",
+  "entry": "wrapt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wrapt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wrapt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wrapt"
+}
