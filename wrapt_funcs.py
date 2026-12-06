@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة wrapt لـ APL.
 
-المغلفات والديكورات.
+مكتبة wrapt — المغلفات والديكورات للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية wrapt، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -19,13 +19,12 @@ WRAPT_FUNCS = {
     "رابت_باتشيس_وراب_فونكتيون_غلاف": "wrapt.patches.wrap_function_wrapper",
     "رابت_باتشيس_وراب_وبجيكت": "wrapt.patches.wrap_object",
     "رابت_باتشيس_وراب_وبجيكت_اتريبوت": "wrapt.patches.wrap_object_attribute",
+    "رابت_ديكوراتورس_ادابتير_غلاف": "wrapt.decorators.AdapterWrapper",
     "رابت_ديكوراتورس_ادابتير_فاكتوري": "wrapt.decorators.AdapterFactory",
+    "رابت_ديكوراتورس_ديليجاتيد_ادابتير_فاكتوري": "wrapt.decorators.DelegatedAdapterFactory",
+    "رابت_ديكوراتورس_سينتشرونيزيد": "wrapt.decorators.synchronized",
     "رابت_ديكوراتورس_مزخرف": "wrapt.decorators.decorator",
-    "رابت_ورابيرس_بارتيال_كالابل_وبجيكت_بروكسي": "wrapt.wrappers.PartialCallableObjectProxy",
-    "رابت_ورابيرس_باوند_فونكتيون_غلاف": "wrapt.wrappers.BoundFunctionWrapper",
-    "رابت_ورابيرس_فونكتيون_غلاف": "wrapt.wrappers.FunctionWrapper",
-    "رابت_ورابيرس_كالابل_وبجيكت_بروكسي": "wrapt.wrappers.CallableObjectProxy",
-    "رابت_ورابيرس_وبجيكت_بروكسي": "wrapt.wrappers.ObjectProxy",
+    "رابت_ورابيرس_ويث_ميتاكلاس": "wrapt.wrappers.with_metaclass",
     "رابت_ويكريفس_ضعيف_فونكتيون_بروكسي": "wrapt.weakrefs.WeakFunctionProxy",
     "رابت_يمبورتير_ديسكوفير_بوست_يمبورت_هوكس": "wrapt.importer.discover_post_import_hooks",
     "رابت_يمبورتير_ريجيستير_بوست_يمبورت_هوك": "wrapt.importer.register_post_import_hook",
@@ -37,14 +36,18 @@ WRAPT_FUNCS = {
 }
 
 WRAPT_CONSTS = {
+    "رابت_باتشيس_PY2": "wrapt.patches.PY2",
+    "رابت_ديكوراتورس_PY2": "wrapt.decorators.PY2",
+    "رابت_ورابيرس_PY2": "wrapt.wrappers.PY2",
+    "رابت_يمبورتير_PY2": "wrapt.importer.PY2",
 }
 
-IMPORT_MODULES = ['wrapt', 'wrapt.arguments', 'wrapt.caching', 'wrapt.decorators', 'wrapt.doc', 'wrapt.exceptions', 'wrapt.importer', 'wrapt.patches', 'wrapt.proxies', 'wrapt.signature', 'wrapt.synchronization', 'wrapt.weakrefs', 'wrapt.wrappers']
+IMPORT_MODULES = ['wrapt', 'wrapt.arguments', 'wrapt.decorators', 'wrapt.importer', 'wrapt.patches', 'wrapt.weakrefs', 'wrapt.wrappers']
 IMPORT_CHECK = r"(?<![\w.])(?:wrapt)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 WRAPT_HELP = [
-    "# wrapt - المغلفات والديكورات",
+    "# wrapt - مكتبة wrapt — المغلفات والديكورات للغة APL",
 ]
 
 _WRAPT_TOKEN = re.compile(
