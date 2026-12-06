@@ -24,7 +24,7 @@ pip install wrapt
 
 ## الكلمات اللي بتضيفها
 
-**25 عنصراً عربياً** (الدوال: 25، الثوابت: 0).
+**28 عنصراً عربياً** (الدوال: 24، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -38,13 +38,12 @@ pip install wrapt
 | `رابت_باتشيس_وراب_فونكتيون_غلاف` | `wrapt.patches.wrap_function_wrapper` | دالة |
 | `رابت_باتشيس_وراب_وبجيكت` | `wrapt.patches.wrap_object` | دالة |
 | `رابت_باتشيس_وراب_وبجيكت_اتريبوت` | `wrapt.patches.wrap_object_attribute` | دالة |
+| `رابت_ديكوراتورس_ادابتير_غلاف` | `wrapt.decorators.AdapterWrapper` | دالة |
 | `رابت_ديكوراتورس_ادابتير_فاكتوري` | `wrapt.decorators.AdapterFactory` | دالة |
+| `رابت_ديكوراتورس_ديليجاتيد_ادابتير_فاكتوري` | `wrapt.decorators.DelegatedAdapterFactory` | دالة |
+| `رابت_ديكوراتورس_سينتشرونيزيد` | `wrapt.decorators.synchronized` | دالة |
 | `رابت_ديكوراتورس_مزخرف` | `wrapt.decorators.decorator` | دالة |
-| `رابت_ورابيرس_بارتيال_كالابل_وبجيكت_بروكسي` | `wrapt.wrappers.PartialCallableObjectProxy` | دالة |
-| `رابت_ورابيرس_باوند_فونكتيون_غلاف` | `wrapt.wrappers.BoundFunctionWrapper` | دالة |
-| `رابت_ورابيرس_فونكتيون_غلاف` | `wrapt.wrappers.FunctionWrapper` | دالة |
-| `رابت_ورابيرس_كالابل_وبجيكت_بروكسي` | `wrapt.wrappers.CallableObjectProxy` | دالة |
-| `رابت_ورابيرس_وبجيكت_بروكسي` | `wrapt.wrappers.ObjectProxy` | دالة |
+| `رابت_ورابيرس_ويث_ميتاكلاس` | `wrapt.wrappers.with_metaclass` | دالة |
 | `رابت_ويكريفس_ضعيف_فونكتيون_بروكسي` | `wrapt.weakrefs.WeakFunctionProxy` | دالة |
 | `رابت_يمبورتير_ديسكوفير_بوست_يمبورت_هوكس` | `wrapt.importer.discover_post_import_hooks` | دالة |
 | `رابت_يمبورتير_ريجيستير_بوست_يمبورت_هوك` | `wrapt.importer.register_post_import_hook` | دالة |
@@ -53,3 +52,7 @@ pip install wrapt
 | `رابت_يمبورتير_يمبورت_هوك_فيندير` | `wrapt.importer.ImportHookFinder` | دالة |
 | `رابت_يمبورتير_يمبورت_هوك_فيندير_جد_سبيك` | `wrapt.importer.ImportHookFinder.find_spec` | دالة |
 | `رابت_يمبورتير_يمبورت_هوك_فيندير_جد_مودول` | `wrapt.importer.ImportHookFinder.find_module` | دالة |
+| `رابت_باتشيس_PY2` | `wrapt.patches.PY2` | ثابت |
+| `رابت_ديكوراتورس_PY2` | `wrapt.decorators.PY2` | ثابت |
+| `رابت_ورابيرس_PY2` | `wrapt.wrappers.PY2` | ثابت |
+| `رابت_يمبورتير_PY2` | `wrapt.importer.PY2` | ثابت |
